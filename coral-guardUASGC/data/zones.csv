@@ -1,0 +1,7 @@
+Zona,Suhu (°C),pH,Kekeruhan (NTU),Status,Tanggal
+Zona A - Utara,28.4,8.12,1.8,Sehat,2026-12-20
+Zona B - Timur,29.8,7.98,3.2,Waspada (Anomali),2026-12-20
+Zona C - Selatan,31.1,7.82,4.9,Peringatan Bleaching,2026-12-20
+Zona D - Barat,28.1,8.15,1.5,Sehat,2026-12-20
+Zona E - Tengah,29.3,8.02,2.4,Waspada (Anomali),2026-12-20
+Zona F - Tenggara,28.5,8.1,2.0,Sehat,2026-12-22
